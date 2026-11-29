@@ -1,0 +1,53 @@
+﻿faq_id,question,answer,synthetic_demo_content
+FAQ001,What is EstateAI?,EstateAI is a demonstration real-estate discovery platform with synthetic property listings and an AI search assistant.,True
+FAQ002,Are the listings real?,"No. The current dataset is synthetic demo data. Listings, prices, agents and developers are fictional and must not be used for real transactions.",True
+FAQ003,Can I search properties for rent?,"Yes. Use the purpose filter and choose Rent, then refine by location, budget, bedrooms and property type.",True
+FAQ004,Can I search properties to buy?,"Yes. Choose Buy and set your preferred community, budget, property type and bedroom count.",True
+FAQ005,What currency is used?,All sample property prices are expressed in UAE dirhams (AED).,True
+FAQ006,What does price per year mean?,"For rental records, the displayed price is a synthetic annual rent estimate in AED.",True
+FAQ007,What does total price mean?,"For sale records, the displayed price is a synthetic total asking-price field in AED.",True
+FAQ008,Can I compare properties?,"The planned EstateAI marketplace can compare selected listings by price, size, bedrooms, bathrooms and amenities.",True
+FAQ009,Can I filter by bedrooms?,Yes. The dataset includes bedroom counts from studio/zero-bedroom through larger family homes.,True
+FAQ010,What property types are included?,"Apartments, villas, townhouses, penthouses and studios.",True
+FAQ011,What is an off-plan property?,An off-plan property is one marketed before construction is complete. The sample records are fictional.,True
+FAQ012,What is a ready property?,A ready property is marked as available for immediate occupancy in the synthetic dataset.,True
+FAQ013,What is furnished?,Furnished indicates that the sample listing is marked as furnished; verify details in any real transaction.,True
+FAQ014,What is semi-furnished?,Semi-furnished means the sample record indicates some furnishings are included.,True
+FAQ015,Can I search by community?,Yes. Search using the community name or filter by community_id/community_name.,True
+FAQ016,What is a property agent?,An agent record represents a fictional demo contact assigned to a sample property.,True
+FAQ017,Are agent phone numbers real?,No. Contact details are generated placeholders and should not be contacted.,True
+FAQ018,Are developers real?,No. Developer profiles in this dataset are fictional demo records.,True
+FAQ019,Does EstateAI provide mortgage approval?,No. This demo dataset does not provide mortgage approval or financial advice.,True
+FAQ020,Can I calculate mortgage payments?,A future calculator can estimate payments using user-entered assumptions; estimates are not bank offers.,True
+FAQ021,Can I save a property?,A saved-properties feature can be added to the marketplace application.,True
+FAQ022,Can I view property images?,"The initial dataset leaves image_url blank. Add only images you own, have licensed, or are permitted to use.",True
+FAQ023,How do I contact an agent?,"In the demo, agent contacts are placeholders. A production platform should use verified agent details and consent-based lead forms.",True
+FAQ024,Are the prices accurate market prices?,No. Prices are randomly generated for software testing and are not market valuations.,True
+FAQ025,Can I use this data in a portfolio project?,"Yes, describe it clearly as synthetic demonstration data and do not present it as verified inventory.",True
+FAQ026,What is square footage?,area_sqft records the sample property's approximate internal or saleable area in square feet.,True
+FAQ027,What is a community?,A community is a named residential or mixed-use area used to group sample listings.,True
+FAQ028,What is a district?,A district is a broader location grouping used for filtering and discovery.,True
+FAQ029,What amenities are included?,"Sample amenity tags may include pools, gyms, parking, gardens, security and play areas.",True
+FAQ030,Can I filter by budget?,Yes. Use minimum and maximum AED price filters.,True
+FAQ031,Can I filter by area?,Yes. Filter listings using area_sqft.,True
+FAQ032,Can I filter by furnishing?,"Yes. Use Furnished, Unfurnished or Semi-furnished.",True
+FAQ033,Can I filter by listing status?,Yes. Use Ready or Off-plan.,True
+FAQ034,Does EstateAI guarantee property availability?,No. These are synthetic records and do not represent real availability.,True
+FAQ035,Does EstateAI handle payments?,No. Payment processing is outside the scope of this demo dataset.,True
+FAQ036,Does EstateAI provide legal advice?,No. Consult a qualified UAE property professional for legal and contractual matters.,True
+FAQ037,What documents are needed to rent in Dubai?,Requirements vary by situation and can change. Confirm current requirements with the relevant authority or a qualified professional.,True
+FAQ038,What documents are needed to buy property?,Requirements depend on buyer status and transaction type. Verify current requirements with a licensed professional.,True
+FAQ039,Can overseas buyers use the platform?,"The demo can support searches by overseas users, but real purchase eligibility should be checked with qualified UAE professionals.",True
+FAQ040,What is a listing ID?,Each synthetic property has a unique property_id such as EST000001.,True
+FAQ041,What is a community ID?,Each community has a unique community_id such as COM001.,True
+FAQ042,What is an agent ID?,Each fictional agent has a unique agent_id such as AG0001.,True
+FAQ043,What is a developer ID?,Each fictional developer has a unique developer_id such as DEV001.,True
+FAQ044,Can I search with natural language?,"The AI assistant can translate requests into structured filters, such as location, budget, bedrooms and property purpose.",True
+FAQ045,Can the AI recommend properties?,It can rank matching synthetic listings based on the user's stated preferences.,True
+FAQ046,Will the AI invent listings?,It should only describe records returned by the database and clearly say when no matching records are found.,True
+FAQ047,How should the chatbot answer when there are no matches?,"It should explain that no records matched and suggest broadening the budget, location or property type.",True
+FAQ048,Can I ask for a three-bedroom townhouse?,"Yes. The chatbot should identify bedrooms=3, property_type=Townhouse and search the listings table.",True
+FAQ049,Can I ask for properties under AED 2 million?,"Yes. The chatbot should apply a maximum price filter of 2,000,000 AED.",True
+FAQ050,Can I search near Dubai Marina?,Yes. Use Dubai Marina as the community or location filter.,True
+FAQ051,Is this a live property portal?,No. This is a local development dataset for building and testing EstateAI.,True
+FAQ052,How should this dataset be updated?,"Replace synthetic data with properly licensed, verified listings before any real-world launch.",True

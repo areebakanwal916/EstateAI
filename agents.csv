@@ -1,0 +1,101 @@
+﻿agent_id,agent_name,agency_name,specialty,languages,email,phone,synthetic_record
+AG0001,Lina Khan,EstateAI Partner Agency 01,Off-plan properties,"English, Urdu",agent001@example.com,+971-50-4744854,True
+AG0002,Zain Saeed,EstateAI Partner Agency 02,Apartments,"English, Arabic",agent002@example.com,+971-50-8078673,True
+AG0003,Sara Khan,EstateAI Partner Agency 03,Apartments,"English, Urdu",agent003@example.com,+971-50-4903402,True
+AG0004,Tariq Nasser,EstateAI Partner Agency 04,Apartments,"English, Urdu",agent004@example.com,+971-50-8038374,True
+AG0005,Noor Siddiqui,EstateAI Partner Agency 05,Leasing,"English, Hindi",agent005@example.com,+971-50-1109031,True
+AG0006,Maya Saeed,EstateAI Partner Agency 06,Luxury homes,"English, Hindi",agent006@example.com,+971-50-5661907,True
+AG0007,Zain Rahman,EstateAI Partner Agency 07,Off-plan properties,"English, Arabic",agent007@example.com,+971-50-2556017,True
+AG0008,Khalid Ali,EstateAI Partner Agency 08,Off-plan properties,"English, Hindi",agent008@example.com,+971-50-5437923,True
+AG0009,Sara Saeed,EstateAI Partner Agency 09,Luxury homes,"English, Arabic",agent009@example.com,+971-50-7350753,True
+AG0010,Omar Qureshi,EstateAI Partner Agency 10,Off-plan properties,"English, Hindi",agent010@example.com,+971-50-4226067,True
+AG0011,Omar Khan,EstateAI Partner Agency 11,Villas and townhouses,"English, Hindi",agent011@example.com,+971-50-2338687,True
+AG0012,Noor Karim,EstateAI Partner Agency 12,Apartments,"English, Arabic, Urdu",agent012@example.com,+971-50-5663623,True
+AG0013,Yusuf Ibrahim,EstateAI Partner Agency 13,Off-plan properties,"English, Urdu",agent013@example.com,+971-50-7210606,True
+AG0014,Mariam Rahman,EstateAI Partner Agency 14,Off-plan properties,"English, Arabic",agent014@example.com,+971-50-3871230,True
+AG0015,Hana Saeed,EstateAI Partner Agency 15,Villas and townhouses,"English, Urdu",agent015@example.com,+971-50-8755439,True
+AG0016,Khalid Malik,EstateAI Partner Agency 16,Leasing,"English, Urdu",agent016@example.com,+971-50-6440561,True
+AG0017,Sara Rahman,EstateAI Partner Agency 17,Apartments,"English, Hindi",agent017@example.com,+971-50-7730428,True
+AG0018,Hassan Ali,EstateAI Partner Agency 18,Villas and townhouses,"English, Hindi",agent018@example.com,+971-50-4567281,True
+AG0019,Dina Farouk,EstateAI Partner Agency 19,Luxury homes,"English, Urdu",agent019@example.com,+971-50-5443951,True
+AG0020,Zain Rahman,EstateAI Partner Agency 20,Leasing,"English, Hindi",agent020@example.com,+971-50-8187926,True
+AG0021,Samir Farouk,EstateAI Partner Agency 01,Off-plan properties,"English, Urdu",agent021@example.com,+971-50-3320821,True
+AG0022,Tariq Siddiqui,EstateAI Partner Agency 02,Apartments,"English, Arabic",agent022@example.com,+971-50-2839607,True
+AG0023,Zain Ibrahim,EstateAI Partner Agency 03,Villas and townhouses,"English, Arabic, Urdu",agent023@example.com,+971-50-2065818,True
+AG0024,Khalid Farouk,EstateAI Partner Agency 04,Leasing,"English, Arabic, Urdu",agent024@example.com,+971-50-9877065,True
+AG0025,Hassan Qureshi,EstateAI Partner Agency 05,Apartments,"English, Arabic",agent025@example.com,+971-50-5476583,True
+AG0026,Rayan Ali,EstateAI Partner Agency 06,Off-plan properties,"English, Arabic, Urdu",agent026@example.com,+971-50-3653446,True
+AG0027,Yusuf Khan,EstateAI Partner Agency 07,Off-plan properties,"English, Urdu",agent027@example.com,+971-50-9517485,True
+AG0028,Lina Karim,EstateAI Partner Agency 08,Off-plan properties,"English, Urdu",agent028@example.com,+971-50-3564217,True
+AG0029,Mariam Mirza,EstateAI Partner Agency 09,Villas and townhouses,"English, Arabic",agent029@example.com,+971-50-6438436,True
+AG0030,Dina Khan,EstateAI Partner Agency 10,Apartments,"English, Hindi",agent030@example.com,+971-50-6159230,True
+AG0031,Noor Khan,EstateAI Partner Agency 11,Villas and townhouses,"English, Arabic",agent031@example.com,+971-50-2437026,True
+AG0032,Dina Karim,EstateAI Partner Agency 12,Apartments,"English, Urdu",agent032@example.com,+971-50-3154051,True
+AG0033,Dina Qureshi,EstateAI Partner Agency 13,Villas and townhouses,"English, Hindi",agent033@example.com,+971-50-9852897,True
+AG0034,Nadia Farouk,EstateAI Partner Agency 14,Villas and townhouses,"English, Urdu",agent034@example.com,+971-50-6229731,True
+AG0035,Khalid Ibrahim,EstateAI Partner Agency 15,Off-plan properties,"English, Arabic, Urdu",agent035@example.com,+971-50-9683481,True
+AG0036,Yusuf Ali,EstateAI Partner Agency 16,Villas and townhouses,"English, Urdu",agent036@example.com,+971-50-2074176,True
+AG0037,Rayan Khan,EstateAI Partner Agency 17,Leasing,"English, Urdu",agent037@example.com,+971-50-4694634,True
+AG0038,Amir Ali,EstateAI Partner Agency 18,Apartments,"English, Urdu",agent038@example.com,+971-50-2130789,True
+AG0039,Sara Karim,EstateAI Partner Agency 19,Off-plan properties,"English, Arabic",agent039@example.com,+971-50-9626108,True
+AG0040,Noor Malik,EstateAI Partner Agency 20,Luxury homes,"English, Urdu",agent040@example.com,+971-50-3219824,True
+AG0041,Samir Nasser,EstateAI Partner Agency 01,Luxury homes,"English, Urdu",agent041@example.com,+971-50-8935169,True
+AG0042,Layla Rahman,EstateAI Partner Agency 02,Apartments,"English, Arabic",agent042@example.com,+971-50-8231838,True
+AG0043,Mariam Farouk,EstateAI Partner Agency 03,Luxury homes,"English, Arabic, Urdu",agent043@example.com,+971-50-1908841,True
+AG0044,Lina Khan,EstateAI Partner Agency 04,Luxury homes,"English, Hindi",agent044@example.com,+971-50-2833230,True
+AG0045,Noor Rahman,EstateAI Partner Agency 05,Villas and townhouses,"English, Arabic, Urdu",agent045@example.com,+971-50-3351868,True
+AG0046,Layla Ahmed,EstateAI Partner Agency 06,Off-plan properties,"English, Arabic, Urdu",agent046@example.com,+971-50-5191056,True
+AG0047,Omar Siddiqui,EstateAI Partner Agency 07,Leasing,"English, Arabic",agent047@example.com,+971-50-1848731,True
+AG0048,Hana Karim,EstateAI Partner Agency 08,Apartments,"English, Arabic",agent048@example.com,+971-50-4965789,True
+AG0049,Maya Farouk,EstateAI Partner Agency 09,Luxury homes,"English, Arabic, Urdu",agent049@example.com,+971-50-4586084,True
+AG0050,Khalid Mansour,EstateAI Partner Agency 10,Apartments,"English, Urdu",agent050@example.com,+971-50-7358113,True
+AG0051,Amir Farouk,EstateAI Partner Agency 11,Off-plan properties,"English, Arabic, Urdu",agent051@example.com,+971-50-5785687,True
+AG0052,Layla Saeed,EstateAI Partner Agency 12,Leasing,"English, Arabic, Urdu",agent052@example.com,+971-50-3597059,True
+AG0053,Adam Malik,EstateAI Partner Agency 13,Villas and townhouses,"English, Arabic",agent053@example.com,+971-50-2022698,True
+AG0054,Rayan Khan,EstateAI Partner Agency 14,Apartments,"English, Arabic, Urdu",agent054@example.com,+971-50-9436429,True
+AG0055,Tariq Ahmed,EstateAI Partner Agency 15,Apartments,"English, Arabic",agent055@example.com,+971-50-4117625,True
+AG0056,Omar Nasser,EstateAI Partner Agency 16,Apartments,"English, Urdu",agent056@example.com,+971-50-7774229,True
+AG0057,Lina Mansour,EstateAI Partner Agency 17,Leasing,"English, Urdu",agent057@example.com,+971-50-1666754,True
+AG0058,Nadia Ali,EstateAI Partner Agency 18,Luxury homes,"English, Hindi",agent058@example.com,+971-50-5374922,True
+AG0059,Adam Ibrahim,EstateAI Partner Agency 19,Off-plan properties,"English, Urdu",agent059@example.com,+971-50-5456272,True
+AG0060,Khalid Ahmed,EstateAI Partner Agency 20,Off-plan properties,"English, Arabic, Urdu",agent060@example.com,+971-50-6304573,True
+AG0061,Omar Khan,EstateAI Partner Agency 01,Luxury homes,"English, Arabic",agent061@example.com,+971-50-2229110,True
+AG0062,Hana Rahman,EstateAI Partner Agency 02,Leasing,"English, Hindi",agent062@example.com,+971-50-3222252,True
+AG0063,Mariam Mansour,EstateAI Partner Agency 03,Apartments,"English, Urdu",agent063@example.com,+971-50-7199635,True
+AG0064,Aisha Ahmed,EstateAI Partner Agency 04,Luxury homes,"English, Hindi",agent064@example.com,+971-50-9874152,True
+AG0065,Amir Ibrahim,EstateAI Partner Agency 05,Leasing,"English, Hindi",agent065@example.com,+971-50-2737893,True
+AG0066,Zain Malik,EstateAI Partner Agency 06,Apartments,"English, Arabic",agent066@example.com,+971-50-3607983,True
+AG0067,Hassan Malik,EstateAI Partner Agency 07,Leasing,"English, Urdu",agent067@example.com,+971-50-6752576,True
+AG0068,Adam Ibrahim,EstateAI Partner Agency 08,Off-plan properties,"English, Arabic, Urdu",agent068@example.com,+971-50-5213115,True
+AG0069,Sara Ali,EstateAI Partner Agency 09,Luxury homes,"English, Hindi",agent069@example.com,+971-50-1739653,True
+AG0070,Amir Haddad,EstateAI Partner Agency 10,Villas and townhouses,"English, Hindi",agent070@example.com,+971-50-3710895,True
+AG0071,Yusuf Qureshi,EstateAI Partner Agency 11,Luxury homes,"English, Arabic",agent071@example.com,+971-50-2876932,True
+AG0072,Omar Mansour,EstateAI Partner Agency 12,Villas and townhouses,"English, Arabic",agent072@example.com,+971-50-7194416,True
+AG0073,Samir Qureshi,EstateAI Partner Agency 13,Villas and townhouses,"English, Arabic, Urdu",agent073@example.com,+971-50-3138181,True
+AG0074,Sara Malik,EstateAI Partner Agency 14,Off-plan properties,"English, Arabic",agent074@example.com,+971-50-7003042,True
+AG0075,Adam Ibrahim,EstateAI Partner Agency 15,Villas and townhouses,"English, Arabic",agent075@example.com,+971-50-6933742,True
+AG0076,Hana Mansour,EstateAI Partner Agency 16,Luxury homes,"English, Urdu",agent076@example.com,+971-50-4971793,True
+AG0077,Maya Mirza,EstateAI Partner Agency 17,Villas and townhouses,"English, Arabic, Urdu",agent077@example.com,+971-50-1415846,True
+AG0078,Maya Saeed,EstateAI Partner Agency 18,Off-plan properties,"English, Arabic, Urdu",agent078@example.com,+971-50-5163555,True
+AG0079,Hassan Ahmed,EstateAI Partner Agency 19,Apartments,"English, Arabic, Urdu",agent079@example.com,+971-50-1649691,True
+AG0080,Dina Rahman,EstateAI Partner Agency 20,Villas and townhouses,"English, Arabic, Urdu",agent080@example.com,+971-50-6866294,True
+AG0081,Aisha Karim,EstateAI Partner Agency 01,Villas and townhouses,"English, Urdu",agent081@example.com,+971-50-1397023,True
+AG0082,Adam Farouk,EstateAI Partner Agency 02,Off-plan properties,"English, Hindi",agent082@example.com,+971-50-2164686,True
+AG0083,Hassan Haddad,EstateAI Partner Agency 03,Leasing,"English, Arabic, Urdu",agent083@example.com,+971-50-9996207,True
+AG0084,Rayan Khan,EstateAI Partner Agency 04,Apartments,"English, Hindi",agent084@example.com,+971-50-3995870,True
+AG0085,Samir Malik,EstateAI Partner Agency 05,Apartments,"English, Arabic",agent085@example.com,+971-50-8290770,True
+AG0086,Mariam Saeed,EstateAI Partner Agency 06,Off-plan properties,"English, Arabic, Urdu",agent086@example.com,+971-50-9580255,True
+AG0087,Lina Farouk,EstateAI Partner Agency 07,Leasing,"English, Urdu",agent087@example.com,+971-50-5273534,True
+AG0088,Sara Saeed,EstateAI Partner Agency 08,Luxury homes,"English, Arabic",agent088@example.com,+971-50-9722815,True
+AG0089,Hana Ibrahim,EstateAI Partner Agency 09,Villas and townhouses,"English, Hindi",agent089@example.com,+971-50-8235969,True
+AG0090,Omar Ibrahim,EstateAI Partner Agency 10,Off-plan properties,"English, Hindi",agent090@example.com,+971-50-3090865,True
+AG0091,Aisha Qureshi,EstateAI Partner Agency 11,Off-plan properties,"English, Arabic, Urdu",agent091@example.com,+971-50-6472441,True
+AG0092,Khalid Saeed,EstateAI Partner Agency 12,Off-plan properties,"English, Urdu",agent092@example.com,+971-50-4218542,True
+AG0093,Layla Ibrahim,EstateAI Partner Agency 13,Luxury homes,"English, Urdu",agent093@example.com,+971-50-6049101,True
+AG0094,Khalid Qureshi,EstateAI Partner Agency 14,Apartments,"English, Hindi",agent094@example.com,+971-50-5813613,True
+AG0095,Adam Farouk,EstateAI Partner Agency 15,Leasing,"English, Hindi",agent095@example.com,+971-50-8801207,True
+AG0096,Yusuf Siddiqui,EstateAI Partner Agency 16,Villas and townhouses,"English, Arabic, Urdu",agent096@example.com,+971-50-3846949,True
+AG0097,Omar Malik,EstateAI Partner Agency 17,Leasing,"English, Hindi",agent097@example.com,+971-50-2566777,True
+AG0098,Noor Ibrahim,EstateAI Partner Agency 18,Off-plan properties,"English, Urdu",agent098@example.com,+971-50-4340845,True
+AG0099,Zain Khan,EstateAI Partner Agency 19,Apartments,"English, Urdu",agent099@example.com,+971-50-8971465,True
+AG0100,Nadia Karim,EstateAI Partner Agency 20,Apartments,"English, Arabic, Urdu",agent100@example.com,+971-50-7953166,True

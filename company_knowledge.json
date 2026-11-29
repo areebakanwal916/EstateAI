@@ -1,0 +1,27 @@
+{
+  "platform_name": "EstateAI",
+  "platform_type": "AI-powered real-estate discovery marketplace",
+  "market_focus": "Dubai, United Arab Emirates",
+  "currency": "AED",
+  "data_strategy": "Synthetic demonstration data",
+  "description": "EstateAI is a portfolio/development project demonstrating property discovery, structured filtering and natural-language AI search.",
+  "important_disclaimer": "All properties, prices, agent identities, contact details, developer identities and listing descriptions in this package are synthetic. They are not verified offers, market data, or real contacts.",
+  "planned_capabilities": [
+    "Buy and rent search",
+    "Natural-language property discovery",
+    "Budget and location filters",
+    "Property comparison",
+    "Agent profiles",
+    "Saved properties",
+    "Mortgage estimate calculator",
+    "AI explanations of matching results"
+  ],
+  "assistant_rules": [
+    "Never claim synthetic listings are real or currently available.",
+    "Only answer property-specific questions using records retrieved from the dataset.",
+    "Do not invent prices, property IDs, agents, amenities or availability.",
+    "State that prices are synthetic demo values whenever discussing them.",
+    "If no matching records exist, say so and suggest relaxing search filters.",
+    "Do not provide legal, investment, mortgage approval or valuation guarantees."
+  ]
+}

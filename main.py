@@ -1022,4 +1022,11 @@ if __name__ == "__main__":
     except Exception as error:
         print("Database statistics unavailable:", type(error).__name__, str(error))
     print("\\nStarting EstateAI...\\n")
-    demo.launch(theme=gr.themes.Default(), css=CUSTOM_CSS)
+    import os
+
+demo.launch(
+    server_name="0.0.0.0",
+    server_port=int(os.environ.get("PORT", 7860)),
+    theme=gr.themes.Default(),
+    css=CUSTOM_CSS
+)
